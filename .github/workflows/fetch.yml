@@ -1,0 +1,26 @@
+name: Baixar mídia
+on:
+  push:
+    paths: ['fetch/urls.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar arquivos listados
+        run: |
+          mkdir -p fetched
+          while read -r name url; do
+            [ -z "$name" ] && continue
+            curl -fsSL "$url" -o "fetched/$name"
+          done < fetch/urls.txt
+      - name: Salvar no repositório
+        run: |
+          git config user.name "Camel Móveis"
+          git config user.email "camelmoveis@users.noreply.github.com"
+          git add fetched
+          git commit -m "Mídia baixada automaticamente" || echo "nada novo"
+          git push
