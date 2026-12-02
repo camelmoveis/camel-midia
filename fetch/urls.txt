@@ -1,2 +1,2 @@
-cnc_ia_a.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/image_1796235129668_84e6d6e3_1796235130142_dd6c6f21.png
-cnc_ia_b.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/image_1796235130043_61c02091_1796235130869_44aa39b7.png
+est_ia_a.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/image_1796235347137_ec207e47_1796235347418_ec7db24d.png
+est_ia_b.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/image_1796235347586_4484100d_1796235348184_ddef1d95.png
