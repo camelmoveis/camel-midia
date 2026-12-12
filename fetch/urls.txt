@@ -1,2 +1,1 @@
-sala_reuniao_a.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/021797079700866651bcb683a664fec8e1b815c68d8e2de851042_1797079714548_72004c45.png
-sala_reuniao_b.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/021797079700847cab51c90d4ba35885c8041829e1e0de9af788e_1797079722384_86375794.png
+mesa_kling.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/ef53fc0ad13593874de806d0711772da-6564e231-3857-411a-aaf7-0f28f22fb02d_c2pa_1797080218282_af18cca9.png
