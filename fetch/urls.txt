@@ -1,12 +1,2 @@
-st_6517968279149435457.jpg https://static.metricool.com/planner/202612/8488155-file-6517968279149435457.jpeg
-st_11732227944867155544.jpg https://static.metricool.com/planner/202612/8488155-file-11732227944867155544.jpeg
-st_16104470630452112259.jpg https://static.metricool.com/planner/202612/8488155-file-16104470630452112259.jpeg
-st_6381402300531600463.jpg https://static.metricool.com/planner/202612/8488155-file-6381402300531600463.jpeg
-gmb_12115529025659742238.jpg https://static.metricool.com/planner/202612/8488155-file-12115529025659742238.jpeg
-gmb_16531911875771519490.jpg https://static.metricool.com/planner/202612/8488155-file-16531911875771519490.jpeg
-gmb_10936614965437614467.jpg https://static.metricool.com/planner/202612/8488155-file-10936614965437614467.jpeg
-gmb_7894021218539146490.jpg https://static.metricool.com/planner/202612/8488155-file-7894021218539146490.jpeg
-tt_2633863623527165031.jpg https://static.metricool.com/planner/202612/8488155-file-2633863623527165031.jpeg
-tt_1855594156217314492.jpg https://static.metricool.com/planner/202612/8488155-file-1855594156217314492.jpeg
-tt_7079075312555220380.jpg https://static.metricool.com/planner/202612/8488155-file-7079075312555220380.jpeg
-tt_6097666388350823623.jpg https://static.metricool.com/planner/202612/8488155-file-6097666388350823623.jpeg
+sala_reuniao_a.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/021797079700866651bcb683a664fec8e1b815c68d8e2de851042_1797079714548_72004c45.png
+sala_reuniao_b.png https://cdn.openart.ai/openart-ai/production/2026-12/create-image/8cmXzvKrPKW6n8eNR55r/021797079700847cab51c90d4ba35885c8041829e1e0de9af788e_1797079722384_86375794.png
